@@ -22,7 +22,12 @@ class Cashier {
         freq += 1;
         double bill = 0;
         for(int i=0;i<product.length;i++) {
-            bill += (double)map.get(product[i]) * amount[i];
+            for(int j=0;j<products.length;j++) {
+                if(product[i] == products[j]) {
+                    bill += (double)prices[j] * amount[i];
+                    break;
+                }
+            }
         }
 
         if(freq == n) {
