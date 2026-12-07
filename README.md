@@ -173,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1661-average-time-of-process-per-machine](https://github.com/HarshithaGattu1/Leetcode-Solutions/tree/master/1661-average-time-of-process-per-machine) |
 | [1683-invalid-tweets](https://github.com/HarshithaGattu1/Leetcode-Solutions/tree/master/1683-invalid-tweets) |
 | [1729-find-followers-count](https://github.com/HarshithaGattu1/Leetcode-Solutions/tree/master/1729-find-followers-count) |
+| [1978-employees-whose-manager-left-the-company](https://github.com/HarshithaGattu1/Leetcode-Solutions/tree/master/1978-employees-whose-manager-left-the-company) |
 ## Simulation
 |  |
 | ------- |
