@@ -8,7 +8,7 @@ class Solution {
             totalSum += (long)num;
         }
 
-        int diff = Integer.MAX_VALUE;
+        long diff = Long.MAX_VALUE;
         long leftSum = 0;
         long rightSum = 0;
         for(int i=0;i<n;i++) {
@@ -21,7 +21,7 @@ class Solution {
                 rightAvg = rightSum/(n-i-1);
             }
 
-            int currDiff = (int)Math.abs(leftAvg - rightAvg);
+            long currDiff = Math.abs(leftAvg - rightAvg);
             if(currDiff < diff) {
                 diff = currDiff;
                 ind = i;
